@@ -8,7 +8,7 @@ This repository contains a snapshot of the City of Toronto's Distribution Waterm
 - Format: GeoPackage
 - CRS: EPSG:2952
 - Download date: November 11, 2026
-- Original records: 46,963
+- Original records: 46,967
 
 The file is kept in its original format without any cleaning or modifications. This snapshot is used to ensure consistent results across both projects.
 
